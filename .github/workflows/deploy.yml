@@ -46,6 +46,8 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+          # без этого скрытые файлы (.well-known/security.txt, .nojekyll) не попадают в артефакт
+          include-hidden-files: true
 
   deploy:
     needs: build
