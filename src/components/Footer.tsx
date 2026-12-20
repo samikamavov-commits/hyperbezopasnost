@@ -63,7 +63,7 @@ export function Footer() {
           </div>
           <div className="footer-bottom-links">
             <Link className="link-underline" to="/privacy">Политика конфиденциальности</Link>
-            <a className="link-underline" href="/.well-known/security.txt">security.txt</a>
+            <a className="link-underline" href={`${import.meta.env.BASE_URL}.well-known/security.txt`}>security.txt</a>
             <a className="link-underline" href={`mailto:${site.email}?subject=${encodeURIComponent('Сообщение об уязвимости')}`}>Сообщить об уязвимости</a>
           </div>
         </div>

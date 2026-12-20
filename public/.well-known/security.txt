@@ -1,8 +1,8 @@
 ﻿Contact: mailto:security@hyperbezopasnost.ru
 Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: ru, en
-Canonical: https://hyperbezopasnost.ru/.well-known/security.txt
-Policy: https://hyperbezopasnost.ru/contacts
+Canonical: https://samikamavov-commits.github.io/hyperbezopasnost/.well-known/security.txt
+Policy: https://samikamavov-commits.github.io/hyperbezopasnost/contacts
 
 # TODO: Замените контакт на реальный адрес для приёма сообщений об уязвимостях.
 # При наличии страницы политики responsible disclosure укажите её в Policy.

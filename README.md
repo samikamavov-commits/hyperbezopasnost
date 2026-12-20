@@ -25,6 +25,15 @@ npm run build
 npm run preview
 ```
 
+## Деплой на GitHub Pages
+
+Сайт автоматически собирается и публикуется через GitHub Actions (`.github/workflows/deploy.yml`) при каждом пуше в `main`.
+
+- Публичный URL: https://samikamavov-commits.github.io/hyperbezopasnost/
+- В репозитории: Settings → Pages → Source = **GitHub Actions**.
+- `vite.config.ts` → `base: '/hyperbezopasnost/'`, в `src/App.tsx` роутер получает `basename` из `import.meta.env.BASE_URL`. При переезде на собственный домен в корень поменяйте `base` на `'/'` и обновите `site.url` в `src/data/site.ts`.
+- Для клиентских маршрутов (`/services`, `/cases` и т.д.) при сборке создаётся `dist/404.html` — копия `index.html`, чтобы прямые ссылки на внутренние страницы работали на GitHub Pages.
+
 ## Страницы
 - `/` — главная
 - `/services` — услуги

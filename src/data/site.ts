@@ -8,7 +8,7 @@ export const site = {
   tagline: 'Практическая кибербезопасность для бизнеса',
   description:
     'Пентест, аудит, защита и обучение для B2B-компаний. Находим подтверждённые уязвимости, помогаем исправить и перепроверяем результат.',
-  url: 'https://hyperbezopasnost.ru', // TODO: заменить на боевой домен
+  url: 'https://samikamavov-commits.github.io/hyperbezopasnost/', // GitHub Pages; TODO: заменить на боевой домен при переезде
   locale: 'ru_RU',
   email: 'contact@hyperbezopasnost.ru', // TODO
   phone: '+7 (000) 000-00-00', // TODO
@@ -28,7 +28,7 @@ export const site = {
   },
   formEndpoint: (import.meta.env.VITE_LEAD_ENDPOINT as string) || '',
   socials: [] as { label: string; href: string }[],
-  ogImage: '/og-image.svg',
+  ogImage: 'og-image.svg',
   nav: [
     { label: 'Главная', href: '/' },
     { label: 'Услуги', href: '/services' },

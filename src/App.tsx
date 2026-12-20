@@ -44,9 +44,12 @@ function RouteAnnouncer() {
   return <div id="route-announcer" className="sr-only" aria-live="polite" aria-atomic="true" />;
 }
 
+// На GitHub Pages сайт живёт в подпапке (/hyperbezopasnost/), поэтому роутеру нужен basename из base в vite.config.ts
+const basename = import.meta.env.BASE_URL.replace(/\/$/, '') || '/';
+
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename}>
       <ScrollToTop />
       <RouteAnnouncer />
       <Header />

@@ -4,10 +4,13 @@ import path from 'node:path'
 import { defineConfig } from 'vite'
 
 export default defineConfig({
+  // GitHub Pages публикует проект в подпапке: https://samikamavov-commits.github.io/hyperbezopasnost/
+  // При переезде на собственный домен в корень замените на '/'.
+  base: '/hyperbezopasnost/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './src'),
+      '@': path.resolve(import.meta.dirname, './src'),
     },
   },
   server: {

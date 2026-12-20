@@ -33,7 +33,8 @@ function upsertLink(rel: string, href: string) {
 export function Seo({ title, description, path, type = 'website', noindex, jsonLd }: SeoProps) {
   useEffect(() => {
     const fullTitle = title.includes(site.name) ? title : `${title} — ${site.name}`;
-    const url = new URL(path, site.url).toString();
+    // site.url содержит путь проекта на GitHub Pages (/hyperbezopasnost/), поэтому путь страницы делаем относительным
+    const url = new URL(path.replace(/^\//, ''), site.url).toString();
     document.title = fullTitle;
 
     upsertMeta('name', 'description', description);

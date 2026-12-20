@@ -1,4 +1,4 @@
 ﻿User-agent: *
 Allow: /
 
-Sitemap: https://hyperbezopasnost.ru/sitemap.xml
+Sitemap: https://samikamavov-commits.github.io/hyperbezopasnost/sitemap.xml
